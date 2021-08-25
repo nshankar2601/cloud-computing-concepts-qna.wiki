@@ -15,3 +15,15 @@ LDAP can be used to :
 4) search and compare entries using different commands, modify existing entries, extend entries, abandon requests or unbind operations.
 
 Open LDAP - Opensource LDAP application. It is a windows client and admin tool developed for LDAP database control.
+
+LDAP TCP Port - 389
+LDAP UDP Port - 636
+
+
+Active Directory - Microsoft
+IDM - Identity Manager (RedHat version of AD)
+WinBIND - Used by Linux users to authenticate Linux to Windows directory.
+If a windows AD user wants to authenticate into a Linux machine, WinBIND is used.
+IBM Directory Server - IBM's product.
+JumpCloud 
+ 
